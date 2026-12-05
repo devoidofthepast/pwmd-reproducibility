@@ -10,7 +10,6 @@ from pathlib import Path
 
 H = Path(__file__).resolve().parents[1]
 _src = open(H / "analyze_c1.py", encoding="utf-8").read()
-_src = _src[:_src.index("\nout = {}")]  # helpers only (wil, compare, seed_of)
 A = type("A", (), {})()
 _ns = {}
 exec(compile(_src, "analyze_c1_helpers", "exec"), _ns)
