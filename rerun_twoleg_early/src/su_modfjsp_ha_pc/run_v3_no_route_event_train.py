@@ -13,7 +13,7 @@ from su_modfjsp_ha_pc.pgnd_v4_data import expected_context_names, sha256_file, v
 from su_modfjsp_ha_pc.pgnd_v4_model import read_context_groups, train_v4_model
 from su_modfjsp_ha_pc.pgnd_v5_proposer_ablation import ADVANTAGE_FEATURE_FIELDS, subset_v4_group
 
-# v3 ablation (全部重跑规则_冻结v3 section 4): remove feature group (4), the route and event features of the manuscript
+# ablation: remove feature group (4), the route and event features of the manuscript
 # (route length, edge and bottleneck counts, minimum capacity, maximum blockage probability, event-window overlap, waiting
 # and travel time, active events, event-proximity pressures), in the raw, raw-base and raw-median blocks.
 GROUP4 = ("candidate_route_edge_count", "candidate_route_length", "candidate_route_bottleneck_count", "candidate_route_capacity_min",

@@ -1,4 +1,4 @@
-"""Amendment 3: drl23 diagnostic (all sets pooled and per set) and M top-up on dev syn 630-639."""
+"""drl23 summary (all sets pooled and per set) and M top-up on dev syn 630-639."""
 import glob, json, sys, io, contextlib, collections
 from pathlib import Path
 H = Path(__file__).resolve().parents[1]

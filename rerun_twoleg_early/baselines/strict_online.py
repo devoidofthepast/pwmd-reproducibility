@@ -1,6 +1,6 @@
-"""Strict online execution (2026-11-22, response to review point 1 on the event-timing leak).
+"""Strict online execution (Section 5.4 of the paper).
 
-In the frozen test runs, a committed action is timed against the true event windows at commit time, so that the state seen
+In the main test runs, a committed action is timed against the true event windows at commit time, so that the state seen
 by later decisions can reflect events that are not yet revealed. Here the dispatcher only ever sees a state timed against
 the revealed events:
 

@@ -1,4 +1,4 @@
-"""Development candidate (rerun v2 draft, not frozen): sampled-event certificate for the hidden-event loop.
+"""Sampled-event certificate for the hidden-event loop (first version; the version used in the paper is scenario_cert3.py).
 
 The decoder knows the event process but not its realization: each level has a fixed script of event types, durations and
 severities (the training seeds use the same script), and the hidden-event study draws each event time uniformly in 5-120

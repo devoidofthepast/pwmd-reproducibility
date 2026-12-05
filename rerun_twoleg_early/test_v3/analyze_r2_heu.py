@@ -1,4 +1,4 @@
-"""Amendment 3 section 4: choose the heuristic for P-L (larger mean improvement over rule-lookahead on S)."""
+"""Choose the heuristic for P-L (larger mean improvement over rule-lookahead on S)."""
 import glob, json, sys, io, contextlib, collections
 from pathlib import Path
 H = Path(__file__).resolve().parents[1]

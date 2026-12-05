@@ -1,4 +1,4 @@
-"""v3 step 4: main test set P (全部重跑规则_冻结v3.md section 4). One process per (block, seed, group).
+"""Main test set P. One process per (block, seed, group).
 Usage: python test_v3.py BLOCK SEED GROUP [--runs R]
   BLOCK: S (synthetic, 800-819), C (Mk1 and Edata7, 820-829), L (20-22 jobs, 830-839)
   GROUP: rules | pgnd | drl | ablation (S only) | reference (S only) | ea (S, first 10 seeds)

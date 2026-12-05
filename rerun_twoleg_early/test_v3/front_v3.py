@@ -1,4 +1,4 @@
-"""v3 amendment 2 section 3 (全部重跑规则_v3修正案2_第3节_前沿实验_冻结_20261114.md): front experiment.
+"""Front experiment.
 Usage:
   python front_v3.py SEED det                  PGND (argmax head), 8 rules, DANIEL, DRL-S, HGT, DQN (largest-weight model)
   python front_v3.py SEED ea --method M --run R   NSGA-II, NSGA-III or MOEA/D, run R in 0..4, seed 1000*R + instance seed

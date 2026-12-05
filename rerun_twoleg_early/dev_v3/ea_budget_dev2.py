@@ -1,4 +1,4 @@
-"""v3 step 3: EA per-(re)optimisation budget, 10 s vs 40 s, syn seeds 630-631 (dev, rule in 执行记录 step 3), one run per method, idle machine, 12 workers on 14 cores."""
+"""v3 step 3: EA per-(re)optimisation budget, 10 s vs 40 s, syn seeds 630-631 (development), one run per method, idle machine, 12 workers on 14 cores."""
 import json, sys
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path

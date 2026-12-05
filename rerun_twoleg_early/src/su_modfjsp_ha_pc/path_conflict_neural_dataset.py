@@ -2113,7 +2113,7 @@ def _ordered_candidate_row(row: dict[str, object]) -> dict[str, object]:
     return {field: row.get(field, "") for field in CANDIDATE_FIELDS}
 
 
-# ---- leg-aware event terms (2026-11-09, 改正后复核) ----
+# ---- leg-aware event terms ----
 def _legs_overlap_duration(instance, legs, agv_id):
     """Like _route_event_overlap_duration, over legs ((route, start, end), ...); an event counts once."""
     overlap = 0
@@ -2178,7 +2178,7 @@ def _teacher_legs(instance, candidate):
     raise RuntimeError("rerun A1: teacher-transport candidate without legs (not expected on the label path)")
 
 
-# ---- exact speed-ups (2026-11-12, 全部重跑规则_冻结v3 6b: implementation only; parity in v3_step0/fast_parity.py) ----
+# ---- exact speed-ups (implementation only, same values) ----
 # V3_FAST_PROJ=0 restores the reference functions above. The fast versions return identical results:
 # (1) the projection score uses only route_bottleneck_count from _route_stats (its overlap term is overwritten), so only that
 #     count is computed; (2) a route whose end cannot be below the best end so far is skipped before scheduling it, because

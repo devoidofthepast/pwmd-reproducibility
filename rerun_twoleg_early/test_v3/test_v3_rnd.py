@@ -1,5 +1,5 @@
-"""v3 amendment 1 (全部重跑规则_v3修正案1_随机提名器_20261113.md): random top-k proposer under the same scenario certificate as pgnd.
-Usage: python test_v3_rnd.py BLOCK SEED   (BLOCK S or C). Output: runs/{BLOCK}/random_{SEED}.jsonl. test_v3.py itself is not changed."""
+"""Random top-k proposer under the same scenario certificate as pgnd.
+Usage: python test_v3_rnd.py BLOCK SEED   (BLOCK S or C). Output: runs/{BLOCK}/random_{SEED}.jsonl."""
 import sys
 sys.argv = sys.argv[:3] + ["random"]
 import test_v3 as T  # noqa: E402
@@ -10,7 +10,7 @@ _arms = T.arms
 def arms(group, block, seed):
     if group != "random":
         return _arms(group, block, seed)
-    assert block in ("S", "C"), "amendment 1: P-S and P-C only"
+    assert block in ("S", "C"), "blocks S and C only"
     import scenario_cert2 as C2
     from scenario_cert3 import decode_scen3
     from su_modfjsp_ha_pc.path_conflict_neural_dataset import _explicit_preference_id

@@ -1,6 +1,4 @@
-"""Native-PPO environment wrapper for the AGV-route-event scheduling game (Block N2).
-
-Preregistration: PREREG_BASELINE_EXPANSION_20260727.md (frozen), Block N / N2.
+"""Native-PPO environment wrapper for the AGV-route-event scheduling game.
 
 The agent plays the IDENTICAL game as every other method:
 - action space per step = all (operation, machine) candidates, i.e. each
@@ -16,7 +14,7 @@ State features are GENERIC scheduling features only (operation readiness,
 machine availability/load, AGV availability aggregates, event flags,
 remaining-operation counts, preference vector). The PGND proposer's
 engineered candidate features (`_candidate_row` / regret machinery) are
-deliberately NOT used, per preregistration.
+deliberately NOT used.
 """
 
 from __future__ import annotations
@@ -35,7 +33,7 @@ from pathlib import Path
 
 import numpy as np
 
-_PLAYGROUND_SRC = Path(_pwmd_path('rerun_twoleg_early', 'src'))  # rerun v1
+_PLAYGROUND_SRC = Path(_pwmd_path('rerun_twoleg_early', 'src'))
 _V5_REBUILD = Path(__file__).resolve().parent.parent
 for _p in (str(_PLAYGROUND_SRC), str(_V5_REBUILD)):
     if _p not in sys.path:
@@ -55,7 +53,7 @@ N_OBJECTIVES_MAX = 5
 CONTEXT_DIM = 13 + N_OBJECTIVES_MAX  # 18
 
 # Firewalled evaluation seed ranges (preregistered; never used for training/tuning).
-FIREWALL_SEEDS = frozenset(range(630, 770))  # rerun v1: every dev/test seed block
+FIREWALL_SEEDS = frozenset(range(630, 770))  # every dev/test seed block
 
 _EVENT_GROUPS = {
     "machine_breakdown": 0,
@@ -71,7 +69,7 @@ _EVENT_GROUPS = {
 
 def load_frozen_objective_scales() -> ObjectiveScales:
     """Load the frozen objective-scale contract exactly as run_public_core_v5_block does."""
-    from rerun_paths import EXPECTED_SCALES_SHA, SCALES  # rerun v1
+    from rerun_paths import EXPECTED_SCALES_SHA, SCALES
 
     if sha256_file(SCALES) != EXPECTED_SCALES_SHA:
         raise RuntimeError("objective scales hash mismatch vs preregistration")

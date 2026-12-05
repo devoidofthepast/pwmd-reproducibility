@@ -1,6 +1,6 @@
 """Summarize C-stage batch 1 (c1/): primary 650-659, proposer ablation 680-689, hidden synthetic 740-749.
 Delta = 1 - mean V(PGND) / mean V(opponent), as in the original baseline table; p = seed-cluster exact Wilcoxon on per-seed mean
-differences; tiers of 全部重跑规则_冻结v1.md section 3."""
+differences."""
 import csv
 import glob
 import itertools

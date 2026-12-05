@@ -1,8 +1,8 @@
-"""Additional result figures (2026-11-21), same style and data helpers as make_figs_r2.py. Run from this folder.
-Figure types follow the ASOC exemplars:
-  pgnd_dist   per-case improvement over G-ECT of each method, box plots (Shen et al. 2026, Fig. 8; Cai et al. 2026, Figs. 9 and 12)
-  pgnd_sens   sensitivity to M, ensemble size and training seeds, and the event model (Cai et al. 2026, Fig. 7; Xiao et al. 2026, Fig. 10)
-  pgnd_train  training losses of the five ensemble members (Yuan 2025, Lei 2026, Xiao 2026, Shen 2026)
+"""Additional result figures, same style and data helpers as make_figs_r2.py. Run from this folder.
+Figures:
+  pgnd_dist   per-case improvement over G-ECT of each method, box plots
+  pgnd_sens   sensitivity to M, ensemble size and training seeds, and the event model
+  pgnd_train  training losses of the five ensemble members
 pgnd_sens takes its numbers from tables_v9_sensitivity.tex, which is generated from the frozen runs; pgnd_train reads
 ../rerun_twoleg_early/training_curves_v3 (re-run of the frozen training with loss logging, parity checked)."""
 import json

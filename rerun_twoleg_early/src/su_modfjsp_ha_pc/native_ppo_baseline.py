@@ -1,7 +1,6 @@
-"""Block N native PPO baseline for PGND-V5.
+"""Native PPO baseline.
 
-This module implements the pre-registered Block N baseline from
-``PREREG_BASELINE_EXPANSION_20260727.md``:
+This module implements a native PPO baseline:
 
 * action space: feasible ``(operation, machine)`` pairs, identical candidate set
   to the PGND framework;

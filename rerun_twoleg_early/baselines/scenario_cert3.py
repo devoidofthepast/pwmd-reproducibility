@@ -1,4 +1,4 @@
-"""v3 implementation of the scenario certificate (全部重跑规则_冻结v3 section 6b: speed-ups change the implementation only).
+"""v3 implementation of the scenario certificate (faster, same values).
 decode_scen3 = scenario_cert2.decode_scen2 with identical scenarios evaluated once: scenarios whose event tuples are equal
 are complete-rollout inputs that are equal, so their values are equal; each distinct scenario is evaluated once and the value
 is reused. Returned values, accepted steps and the nominal rollout count are unchanged; unique_rollouts counts the rollouts

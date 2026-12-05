@@ -1,4 +1,4 @@
-"""Amendment 3 section 7: when every rndL process has ended, start heuL seeds 836-839 on the freed cores (R2_FAST_VALUE=1),
+"""Launcher: when every rndL process has ended, start heuL seeds 836-839 on the freed cores (R2_FAST_VALUE=1),
 one at a time while fewer than CAP experiment workers are active, so that the machine is not oversubscribed.
 The queued copies in the 6-worker heuL launcher later skip them (per-case resume, per-job lock)."""
 import os

@@ -1,6 +1,6 @@
-"""PPO training for the native-DRL baseline (Block N2 of PREREG_BASELINE_EXPANSION_20260727).
+"""PPO training for the native-DRL baseline.
 
-Frozen hyperparameters per preregistration: clip 0.2, GAE lambda 0.95, lr 3e-4,
+Fixed hyperparameters: clip 0.2, GAE lambda 0.95, lr 3e-4,
 no hyperparameter search. gamma uses the literature default 0.99. Training
 distribution = seeds 100-119 x {L4, L5} x {raw, realized} x 6 preferences,
 size "small". The only permitted selection is 3 random inits -> pick 1 by
@@ -41,7 +41,7 @@ from su_modfjsp_ha_pc.path_conflict_neural_dataset import (  # noqa: E402
 )
 from su_modfjsp_ha_pc.structural import realize_structural_events  # noqa: E402
 
-TRAIN_SEEDS = tuple(range(600, 620))  # rerun v1
+TRAIN_SEEDS = tuple(range(600, 620))
 TRAIN_LEVELS = ("L4", "L5")
 TRAIN_MODES = ("raw", "realized")
 N_PREFERENCES = 6
@@ -258,9 +258,9 @@ def main() -> int:
     parser.add_argument("--episodes-per-update", type=int, default=16)
     parser.add_argument("--epochs", type=int, default=4)
     parser.add_argument("--minibatch", type=int, default=256)
-    parser.add_argument("--lr", type=float, default=3e-4)  # frozen (prereg)
-    parser.add_argument("--clip", type=float, default=0.2)  # frozen (prereg)
-    parser.add_argument("--gae-lambda", type=float, default=0.95)  # frozen (prereg)
+    parser.add_argument("--lr", type=float, default=3e-4)  # fixed
+    parser.add_argument("--clip", type=float, default=0.2)  # fixed
+    parser.add_argument("--gae-lambda", type=float, default=0.95)  # fixed
     parser.add_argument("--gamma", type=float, default=0.99)
     parser.add_argument("--vf-coef", type=float, default=0.5)
     parser.add_argument("--ent-coef", type=float, default=0.01)
@@ -279,7 +279,7 @@ def main() -> int:
         args.epochs = 2
         args.minibatch = 64
 
-    seeds = (390,) if args.smoke else TRAIN_SEEDS  # rerun v1 smoke seed
+    seeds = (390,) if args.smoke else TRAIN_SEEDS  # smoke seed
     levels = ("L4",) if args.smoke else TRAIN_LEVELS
     modes = ("raw",) if args.smoke else TRAIN_MODES
     if any(seed in FIREWALL_SEEDS for seed in seeds):

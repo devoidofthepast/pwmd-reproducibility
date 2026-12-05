@@ -747,7 +747,7 @@ def _shortest_path_edges_impl(path_edges: tuple[PathEdge, ...], source: str, tar
 
 
 
-# ---- early departure two-leg transport (2026-11-09, 提前出发试验) ----
+# ---- early departure two-leg transport ----
 def early_leg_split(instance, origin, pickup, route):
     """Number of leading edges in route that form the empty leg (walk from origin until pickup is first reached)."""
     if origin == pickup or not route:
@@ -856,7 +856,7 @@ import os as _os  # noqa: E402
 _DIAG_CEIL_TOTAL = _os.environ.get("EARLY_DIAG_CEIL_TOTAL") == "1"  # diagnosis only, default off
 
 
-# ---- exact speed-ups (2026-11-12, 全部重跑规则_冻结v3 6b; V3_FAST_PROJ=0 restores the functions above) ----
+# ---- exact speed-ups (same values; V3_FAST_PROJ=0 restores the functions above) ----
 # _capacity_conflicts: one pass per edge counting active reservations and their earliest end, no intermediate tuple.
 # _transport_event_conflicts: scans only the events that can match (positive duration, AGV or path type), in event order.
 _FAST = _os.environ.get("V3_FAST_PROJ", "1") != "0"

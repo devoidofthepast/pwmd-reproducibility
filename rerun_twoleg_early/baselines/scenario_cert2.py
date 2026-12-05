@@ -1,4 +1,4 @@
-"""Development candidates, round 2 (rerun v2 draft, not frozen). Builds on scenario_cert.scenarios.
+"""Second version of the sampled-event certificate, with top-k nominations. Builds on scenario_cert.scenarios.
 
 decode_scen2 adds to the sampled-event certificate:
 - rule "mean": accept if the mean scenario value beats the mean base value by the relative margin M (= scenario_cert);

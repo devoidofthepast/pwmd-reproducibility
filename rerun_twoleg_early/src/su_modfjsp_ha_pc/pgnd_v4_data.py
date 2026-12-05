@@ -9,7 +9,7 @@ from su_modfjsp_ha_pc.exact_advantage_learnability import AdvantageLearningRow
 
 
 SEED_ROLES = {
-    "train": range(600, 620),  # rerun v1 (全部重跑规则_冻结v1.md)
+    "train": range(600, 620),
     "selection": range(120, 125),
     "calibration": range(125, 130),
     "confirmation": range(130, 140),

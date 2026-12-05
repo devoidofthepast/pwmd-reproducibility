@@ -1,4 +1,4 @@
-"""Pilot (development only, not frozen, not a test result): confidence gate in front of the scenario certificate.
+"""Development pilot (not a test result): confidence gate in front of the scenario certificate.
 Same decoder, scenarios and parameters as dev_v3.py (M = 0.02, K = 8, k = 2); only the selector is wrapped.
 The gate skips the certificate (no rollouts, base action committed) when the ensemble is not confident that the top
 nominee improves on the base action:

@@ -1,4 +1,4 @@
-"""Amendment 3 sections 4 and 6: nocert-gated (S, C, L, per set) and mis (S) under analyze_c1.compare."""
+"""nocert-gated (S, C, L, per set) and mis (S) under analyze_c1.compare."""
 import glob, json, sys, io, contextlib, collections
 from pathlib import Path
 H = Path(__file__).resolve().parents[1]

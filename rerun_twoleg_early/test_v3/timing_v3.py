@@ -1,6 +1,6 @@
-"""v3 step 5 timing (全部重跑规则_冻结v3.md section 6; protocol in 执行记录.md "计时实验口径", 2026-11-13).
+"""Timing experiment.
 One process, one thread, CPU only, idle machine. The GPU stays visible to the process, because hiding it with
-CUDA_VISIBLE_DEVICES=-1 crashes long PGND runs on this machine (执行记录.md, "CPU 崩溃排查"); the proposer inference is
+CUDA_VISIBLE_DEVICES=-1 crashes long PGND runs on this machine; the proposer inference is
 forced to the CPU, and after every case torch.cuda.memory_allocated() must be 0.
 First two seeds of each block: S 800-801, C 820-821 (Mk1 and Edata7), L 830-831.
 Groups: rules, drl, pgnd (pgnd and pgnd-nocert) on every block; reference (rule, PGND and rollout over all candidates, events known) on S.

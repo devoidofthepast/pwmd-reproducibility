@@ -1,4 +1,4 @@
-"""v3 (全部重跑规则_冻结v3.md section 2): shared harness for the published DRL baselines (DANIEL, DRL-S, HGT).
+"""shared harness for the published DRL baselines (DANIEL, DRL-S, HGT).
 
 What is shared by every baseline (the adaptations listed in the manuscript):
 - the instance: the two-leg AGV model; events drawn per seed (event_blind.randomize_events), as in the test sets;

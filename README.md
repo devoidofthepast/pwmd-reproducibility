@@ -121,7 +121,6 @@ The PWMD settings used in all test runs are in `rerun_twoleg_early/v3_final_conf
 ## 6. Notes
 
 - Absolute folder names from the original machine appear in some log and manifest fields. They are provenance only and are not read by the code. The objective-scale file is checked by its SHA-256 hash, so it is kept unchanged.
-- Some docstrings refer to internal protocol documents by file name. These documents are not part of the package. The settings they fixed are stated in the paper and in `v3_final_config.json`.
 - `cpsat_validate_early.py` can also decode two dispatchers with an earlier proposer for comparison. That comparison is not reported in the paper, and `--cpsat-only` skips it. Table 2 uses only the CP-SAT status, bound, objective, and simulator check of each case.
 - The `drl_v3/cheng/` folder contains the full grid-search runs used to select the DQN settings.
 

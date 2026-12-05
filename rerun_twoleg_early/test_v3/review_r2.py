@@ -1,4 +1,4 @@
-"""v3 amendment 3 (全部重跑规则_v3修正案3_二审补充实验_20261118.md): extra arms for the second review round.
+"""Additional arms of the ablation and sensitivity experiments.
 Usage: python review_r2.py BLOCK SEED GROUP
   GROUP drl23 (S, C, L): the four DRL methods choose the operation; the machine is re-chosen by the shared preference
         completion (Eq. 23), as for the Random rule; AGV and route as before. Inference only, no retraining.
@@ -6,7 +6,7 @@ Usage: python review_r2.py BLOCK SEED GROUP
         heu-ect  ranks the non-base candidates by projected completion (Eq. 21), ties by processing time, energy, order;
         heu-cost ranks them by the local cost of Eq. 23 with the machine fixed (the transport rule's own score).
   GROUP heuL (L): the heuristic proposer chosen on S (name in r2_heu_choice.txt), on P-L.
-  GROUP rndL (L): random proposer of amendment 1 on P-L.
+  GROUP rndL (L): random proposer on P-L.
   GROUP mis (S): pgnd with a mis-specified scenario sampler (the true events are unchanged):
         dur0.5 / dur1.5: event durations and breakdown-recovery offsets scaled; tmax90 / tmax160: event times drawn up to
         90 / 160 instead of 120; rate0.5: each unrevealed event unit kept with prob. 0.5; rate1.5: half of the units duplicated.
@@ -24,7 +24,7 @@ HERE = Path(__file__).resolve().parent
 
 
 def _fast_weighted_value(instance, schedule, preference, level, seed, mode, preference_id, method, objective_scales):
-    """Implementation-only speed-up (amendment 3 section 7): the value that _detail_row returns when objective_scales is
+    """Implementation-only speed-up: the value that _detail_row returns when objective_scales is
     given, namely round(objective_breakdown(evaluate_objective_contract(...).raw).weighted_value, 10), without the unused
     metrics and surrogate statistics that _detail_row also computes. Parity: test_v3/r2_fast_parity.py."""
     from su_modfjsp_ha_pc.objective_contract import evaluate_objective_contract, objective_breakdown

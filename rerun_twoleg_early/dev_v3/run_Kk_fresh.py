@@ -1,4 +1,4 @@
-"""2026-11-22 (GPT review point 4): the K x k grid of run_Kk.py on Mk1/Edata7 development seeds 770-779, whose events are
+"""Additional check: the K x k grid of run_Kk.py on Mk1/Edata7 development seeds 770-779, whose events are
 not shared with the training seeds 600-619. Same dev_v3.py, arms and settings; output runs_Kk_fresh."""
 import os
 import subprocess

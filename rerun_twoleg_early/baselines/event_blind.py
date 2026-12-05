@@ -1,4 +1,4 @@
-"""Event-blind evaluation of the frozen PGND-V5 stack. See PROTOCOL_event_blind.md.
+"""Event-blind evaluation: the dispatcher sees only revealed events.
 
 Run with PYTHONPATH pointing at the project's src directory. Writes only to --out.
 """
@@ -13,7 +13,7 @@ import re
 from pathlib import Path
 from time import perf_counter
 
-from rerun_paths import MODEL_DIR, SCALES  # rerun v1
+from rerun_paths import MODEL_DIR, SCALES
 RW = re.compile(r"_RW_(EV\d+)$")
 INF = 10**12
 
@@ -85,7 +85,7 @@ def _commit_strict(*, known, true, preference, true_job, true_op, machine, state
         origin = agv_node[agv.agv_id]
         pickup = job_pickup_of(instance, agv_node, job.job_id)
         tl = two_leg_early_schedule(instance, agv, origin, pickup, route, agv_available[agv.agv_id], earliest_job_ready,
-                                    edge_reservations)  # rerun v1: empty leg + loaded leg, timed against the true events
+                                    edge_reservations)  # empty leg + loaded leg, timed against the true events
         return ({
             "agv_id": agv.agv_id, "from_node": origin, "route": route, "start": tl["start"],
             "end": tl["end"], "wait": tl["delay"], "travel_time": tl["end"] - tl["start"], "route_length": length,

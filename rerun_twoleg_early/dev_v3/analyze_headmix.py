@@ -1,4 +1,4 @@
-"""Amendment 2 development step: head rule for mixed weights (rule in 全部重跑规则_v3修正案2_前沿实验_草案.md section 2).
+"""Development step: head rule for mixed weights.
 Usage: python dev_v3/analyze_headmix.py DIR"""
 import collections, glob, json, sys
 sys.path.insert(0, ".")

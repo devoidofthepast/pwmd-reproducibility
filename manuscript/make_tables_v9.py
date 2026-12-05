@@ -1,6 +1,6 @@
 """v9 manuscript tables from the frozen v3 test set P (rerun_twoleg_early/test_v3/runs). Run from this folder.
-Statistics: seed-cluster exact two-sided Wilcoxon signed-rank test (clusters = (set, seed)), as in the frozen rules v3 section 6.
-Markers (Cai et al., ASOC): '+' PGND significantly better, '-' significantly worse, '*' comparable (p >= 0.05)."""
+Statistics: seed-cluster exact two-sided Wilcoxon signed-rank test (clusters = (set, seed)).
+Markers: '+' PGND significantly better, '-' significantly worse, '*' comparable (p >= 0.05)."""
 import glob
 import json
 from collections import defaultdict

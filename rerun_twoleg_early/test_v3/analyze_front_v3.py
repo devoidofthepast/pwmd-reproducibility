@@ -1,4 +1,4 @@
-"""Front experiment analysis, v3 amendment 2 sec. 3 frozen (全部重跑规则_v3修正案2_第3节_前沿实验_冻结_20261114.md), sec. 5-7.
+"""Front experiment analysis.
 Per instance: min-max normalisation over all methods and runs (before dedupe/filtering; constant dim -> 0), dedupe + non-dominated
 filter per front, exact HV (pymoo 0.6.2, reference point 1.1), IGD+ against Z* = non-dominated union of all methods and runs.
 EAs: indicator per run, mean of the 5 runs. PGND vs each method: seed-cluster (4 instances) exact two-sided Wilcoxon, alpha 0.05.

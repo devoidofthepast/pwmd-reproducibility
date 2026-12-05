@@ -1,4 +1,4 @@
-"""Amendment 3 section 4: heu on C (per set) and rndL on L under analyze_c1.compare."""
+"""heu on C (per set) and rndL on L under analyze_c1.compare."""
 import glob, json, sys, io, contextlib, collections
 from pathlib import Path
 H = Path(__file__).resolve().parents[1]

@@ -1,4 +1,4 @@
-"""v3 amendment 2, development step (全部重跑规则_v3修正案2_前沿实验_草案.md section 2): head rule for mixed preference weights.
+"""Development step: head rule for mixed preference weights.
 Arms on synthetic development seeds 630-639, the 30 mixed vectors of the Das-Dennis set (5 objectives, 3 divisions):
   la            G-ECT (rules_v3 'lookahead' chooser, strict clock), the reference;
   pgnd-argmax   PGND as frozen in v3 (head of the largest weight);

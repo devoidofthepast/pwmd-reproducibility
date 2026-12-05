@@ -1,4 +1,4 @@
-"""v3 (全部重跑规则_冻结v3.md section 2): Cheng et al. (COR 2025) composite-rule DQN, retrained on per-seed random events
+"""Cheng et al. (COR 2025) composite-rule DQN, retrained on per-seed random events
 with the strict clock (the policy sees only revealed events, blind_arms.policy_decode). Network, features, actions, reward
 (decrease of the weighted objective, computed on the executed true schedule) and DQN settings are those of cheng_dqn.py;
 one model per preference as in the original. Model selection on validation seeds 640-649 (random events, strict clock)."""

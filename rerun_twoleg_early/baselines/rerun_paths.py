@@ -1,4 +1,4 @@
-"""Shared paths for the rerun. v3 (全部重跑规则_冻结v3.md): random-event training data, scales and models."""
+"""Shared paths for the rerun. Contents: random-event training data, scales and models."""
 import os as _pwmd_os
 _PWMD_ROOT = _pwmd_os.path.abspath(_pwmd_os.path.join(_pwmd_os.path.dirname(__file__), *['..'] * 2))
 

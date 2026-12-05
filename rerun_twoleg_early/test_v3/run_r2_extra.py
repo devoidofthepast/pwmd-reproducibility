@@ -1,4 +1,4 @@
-"""Amendment 3 section 6: gate (S, C, L) and heuL (L, heuristic from r2_heu_choice.txt). Usage: python run_r2_extra.py WORKERS"""
+"""Launcher of gate (S, C, L) and heuL (L, heuristic from r2_heu_choice.txt). Usage: python run_r2_extra.py WORKERS"""
 import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path

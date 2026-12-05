@@ -1,10 +1,10 @@
-"""Result figures for the second review round (2026-11-19), one shared style. Run from this folder.
-Figure types follow the ASOC exemplars:
-  pgnd_r2_radar      improvement over G-ECT by preference, radar chart (Cai et al. 2026, Fig. 11)
-  pgnd_r2_wtl        win/tie/loss of PGND against every rule and DRL method (Lei et al. 2026, win-rate figures)
-  pgnd_r2_solutions  solutions of PGND, G-ECT and the MOEAs in the makespan-energy plane (Yuan et al. 2025, Fig. 8; Cai et al. 2026, Fig. 10)
-  pgnd_r2_gantt      Gantt charts of G-ECT and PGND on one case, machines and AGVs (4 of the 5 ASOC exemplars)
-  pgnd_r2_budget     improvement against rollouts per case on the development seeds (parameter trend charts)
+"""Result figures in one shared style. Run from this folder.
+Figures:
+  pgnd_r2_radar      improvement over G-ECT by preference, radar chart
+  pgnd_r2_wtl        win/tie/loss of PGND against every rule and DRL method
+  pgnd_r2_solutions  solutions of PGND, G-ECT and the MOEAs in the makespan-energy plane
+  pgnd_r2_gantt      Gantt charts of G-ECT and PGND on one case, machines and AGVs
+  pgnd_r2_budget     improvement against rollouts per case on the development seeds
 Single-column figures are 3.4 in wide and full-width figures 7.0 in wide, so that all text is 7-8 pt in print."""
 import contextlib
 import glob

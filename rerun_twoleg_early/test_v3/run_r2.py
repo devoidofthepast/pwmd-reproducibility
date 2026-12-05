@@ -1,4 +1,4 @@
-"""v3 amendment 3 launcher. Usage: python run_r2.py WORKERS PHASE   (PHASE main | heuL)
+"""Launcher of review_r2.py. Usage: python run_r2.py WORKERS PHASE   (PHASE main | heuL)
 main: drl23 (S, C, L) and the M top-up and heu on S first, then mis on S, heu on C, rndL on L. heuL: after r2_heu_choice.txt.
 Retries a job that exits with 0xC0000142; review_r2 / dev_v3 resume from their output."""
 import os

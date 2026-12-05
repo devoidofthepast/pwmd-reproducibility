@@ -1,4 +1,4 @@
-"""Early-departure test (提前出发试验_规则与记录.md): lookahead and PGND (k=1, frozen models) on seeds 510-519 under
+"""Early-departure test: lookahead and PGND (k=1, frozen models) on seeds 510-519 under
 three simulators: oneleg (original), twoleg (wait until job ready), early (depart when free).
 
 Usage: python run_early.py --variant {oneleg,twoleg,early} --seeds 510 511 ... --out DIR

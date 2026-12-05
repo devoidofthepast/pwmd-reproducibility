@@ -32,7 +32,7 @@ from time import perf_counter
 
 import numpy as np
 
-sys.path.insert(0, _pwmd_path('rerun_twoleg_early', 'src'))  # rerun v1
+sys.path.insert(0, _pwmd_path('rerun_twoleg_early', 'src'))
 from event_blind import SCALES  # noqa: E402
 
 OP_RULES = ("MOPNR", "FIFO", "LWKR", "MWKR")
@@ -115,7 +115,7 @@ def train_one(job):
     rng = random.Random(1000 + 100 * run + pref_index)
     torch.manual_seed(1000 + 100 * run + pref_index)
     instances = []
-    for seed in range(600, 620):  # rerun v1 training seeds
+    for seed in range(600, 620):  # training seeds
         for level in ("L4", "L5"):
             raw = generate_instance(level, "small", seed)
             instances += [raw, realize_structural_events(raw).instance]

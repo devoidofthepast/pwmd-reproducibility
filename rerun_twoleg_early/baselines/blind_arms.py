@@ -24,10 +24,10 @@ from time import perf_counter
 
 from event_blind import INF, MODEL_DIR, SCALES, _commit_strict, blind_instance, decode, randomize_events
 
-BASE = _pwmd_path('rerun_twoleg_early', 'baselines')  # rerun v1
+BASE = _pwmd_path('rerun_twoleg_early', 'baselines')
 OBJECTIVES = ("makespan", "tardiness", "energy", "teacher_path_pressure", "teacher_stability_pressure")
-DQN_DIR = _pwmd_path('rerun_twoleg_early', 'drl', 'cheng', 'final', 'selected')  # rerun v1
-CHECKPOINTS = {"ppoA": _pwmd_path('rerun_twoleg_early', 'drl', 'ppo_a', 'SELECTED', 'checkpoint_latest.pt'), "ppoB": _pwmd_path('rerun_twoleg_early', 'drl', 'ppo_b', 'SELECTED', 'checkpoint_latest.pt')}  # rerun v1: set after selection
+DQN_DIR = _pwmd_path('rerun_twoleg_early', 'drl', 'cheng', 'final', 'selected')
+CHECKPOINTS = {"ppoA": _pwmd_path('rerun_twoleg_early', 'drl', 'ppo_a', 'SELECTED', 'checkpoint_latest.pt'), "ppoB": _pwmd_path('rerun_twoleg_early', 'drl', 'ppo_b', 'SELECTED', 'checkpoint_latest.pt')}  # set after selection
 
 
 def load_policies():
@@ -78,7 +78,7 @@ def load_policies():
             logits, _ = policy_b(torch.from_numpy(x).unsqueeze(0), torch.from_numpy(g).unsqueeze(0), torch.ones((1, len(actions)), dtype=torch.bool))
         return actions[int(logits.argmax(dim=1).item())]
 
-    from cheng_dqn import chooser as dqn_chooser, network as dqn_network  # rerun v1: Cheng DQN arms
+    from cheng_dqn import chooser as dqn_chooser, network as dqn_network  # Cheng DQN arms
     dqn = []
     for i in range(6):
         net = dqn_network()
@@ -155,7 +155,7 @@ def policy_decode(*, true, raw, preference, choose, strict):
 
 
 def _checks(true, schedule, out, seed, level, mode, index, arm, info):
-    """rerun v1: independent route/two-leg timing check and hard-constraint audit."""
+    """independent route/two-leg timing check and hard-constraint audit."""
     tw = str(Path(__file__).resolve().parents[2] / "twoleg")
     if tw not in sys.path:
         sys.path.append(tw)
@@ -199,7 +199,7 @@ def run_seed(job):
                 raw = load_and_extend_public_fjsp(Path(core), level=level, seed=seed, n_agvs=3)
             else:
                 raw = generate_instance(level, "small", seed)
-            if not fixed:  # rerun v1
+            if not fixed:
                 raw = randomize_events(raw, seed, level)
             for mode in ("raw", "realized"):
                 true = realize_structural_events(raw).instance if mode == "realized" else raw
@@ -231,7 +231,7 @@ if __name__ == "__main__":
     parser.add_argument("--core", default=None)
     parser.add_argument("--arms", default="la,pgnd,rnd,nogate,ppoA,ppoB,ppoA_orig,ppoB_orig")
     parser.add_argument("--workers", type=int, default=10)
-    parser.add_argument("--fixed-events", action="store_true")  # rerun v1
+    parser.add_argument("--fixed-events", action="store_true")
     args = parser.parse_args()
     first, last = map(int, args.seeds.split("-"))
     os.makedirs(args.out, exist_ok=True)

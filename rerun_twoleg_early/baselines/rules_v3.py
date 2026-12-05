@@ -1,4 +1,4 @@
-"""v3 (全部重跑规则_冻结v3.md section 4): dispatching-rule baselines as choosers for blind_arms.policy_decode (strict clock).
+"""dispatching-rule baselines as choosers for blind_arms.policy_decode (strict clock).
 
 Rules: the base rule of this paper (global earliest completion, written "lookahead" in the code), SPT, EDD, FIFO, MWKR and
 the random rule with the operation keys of neural_operation_rollout.decode_rule_operation_rollout and the machine chosen by

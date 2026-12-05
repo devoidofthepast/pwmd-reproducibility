@@ -1,4 +1,4 @@
-"""v3 (全部重跑规则_冻结v3.md section 4): GA, NSGA-II, NSGA-III and MOEA/D under hidden events by rescheduling, as Lei et al.
+"""GA, NSGA-II, NSGA-III and MOEA/D under hidden events by rescheduling, as Lei et al.
 (ASOC 2026, section 6.3.4) run their metaheuristics on the dynamic problem: a schedule is optimised from the information
 revealed at time 0, and whenever a new event is revealed the remaining operations are re-optimised from the current state,
 with the previous best genome as one member of the initial population. Each (re)optimisation has the same wall-clock budget
