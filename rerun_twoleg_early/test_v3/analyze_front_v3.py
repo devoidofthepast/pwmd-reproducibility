@@ -14,7 +14,7 @@ import numpy as np
 from pymoo.indicators.hv import HV
 
 D = Path(__file__).resolve().parent
-src = open(D.parents[1] / "manuscript_v9_rerun_20261113" / "make_tables_v9.py", encoding="utf-8").read()
+src = open(D.parents[1] / "manuscript" / "make_tables_v9.py", encoding="utf-8").read()
 a = src.index("def wil(")
 b = src.index("\ndef ", a + 1)
 ns = {"defaultdict": collections.defaultdict}

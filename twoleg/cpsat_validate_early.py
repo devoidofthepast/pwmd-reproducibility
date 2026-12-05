@@ -15,6 +15,10 @@ from time import perf_counter
 
 from ortools.sat.python import cp_model
 
+import sys
+_H = Path(__file__).resolve().parent
+sys.path[:0] = [str(_H), str(_H.parent / "rerun_twoleg_early" / "src"), str(_H.parent / "rerun_twoleg_early" / "baselines")]
+
 OBJ = ("makespan", "tardiness", "energy")
 ESCALE = 10**6
 

@@ -1,6 +1,10 @@
-"""v3 step 3(c) sensitivity, report only. Run from rerun_twoleg_early with PYTHONPATH=.
+"""v3 step 3(c) sensitivity, report only.
 Each variant of PGND (M=0.02, K=8, k=2) vs la and vs the main setting (5 members, 20 training seeds)."""
 import collections, contextlib, glob, io, json, sys
+import os, sys
+from pathlib import Path
+_R = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_R)); os.chdir(_R)
 sys.argv = sys.argv[:1]
 with contextlib.redirect_stdout(io.StringIO()):
     import analyze_c1 as A

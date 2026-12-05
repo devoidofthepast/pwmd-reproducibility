@@ -5,7 +5,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "labels_train_600_619_v3"; LOG = HERE / "label_logs_v3"; LOG.mkdir(exist_ok=True)
 SCALES = HERE / "scales_train_600_619_v3" / "objective_scales.json"
-env = dict(os.environ, PYTHONPATH=f"{HERE / 'src'};{HERE / 'baselines'};{HERE.parent / 'twoleg'}", PYTHONWARNINGS="ignore", OMP_NUM_THREADS="1")
+env = dict(os.environ, PYTHONPATH=os.pathsep.join(map(str, (HERE / 'src', HERE / 'baselines', HERE.parent / 'twoleg'))), PYTHONWARNINGS="ignore", OMP_NUM_THREADS="1")
 def one(ctx):
     seed, level, mode, pi = ctx
     name = f"seed{seed}_{level}_{mode}_pref{pi:02d}"

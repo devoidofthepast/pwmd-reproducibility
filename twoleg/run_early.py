@@ -12,7 +12,7 @@ from pathlib import Path
 from time import perf_counter
 
 HERE = Path(__file__).resolve().parent
-SRC = {"oneleg": "D:/codex_work/urgent_order_dual_agent_20260821/src", "twoleg": str(HERE / "src"),
+SRC = {"oneleg": str(HERE / "src_oneleg"), "twoleg": str(HERE / "src"),
        "early": str(HERE / "early" / "src"), "early_fix": str(HERE / "early_fix" / "src"), "spfix": str(HERE / "spfix" / "src"), "rerun": str(HERE.parent / "rerun_twoleg_early" / "src")}
 
 

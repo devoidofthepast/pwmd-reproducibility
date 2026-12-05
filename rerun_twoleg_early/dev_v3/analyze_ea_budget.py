@@ -1,7 +1,8 @@
 """EA budget rule: mean V over all rows per budget; lower wins; if relative gap < 1%, take 10 s."""
 import json, collections
+from pathlib import Path
 from statistics import mean
-r = [json.loads(l) for l in open("ea_budget_630_631.jsonl") if l.strip()]
+r = [json.loads(l) for l in open(Path(__file__).resolve().parent / "ea_budget_630_631.jsonl") if l.strip()]
 by = collections.defaultdict(list); bm = collections.defaultdict(list); w = collections.defaultdict(list)
 for x in r:
     by[x["budget"]].append(x["value"]); bm[(x["method"], x["budget"])].append(x["value"]); w[x["budget"]].append(x["wall_s"])

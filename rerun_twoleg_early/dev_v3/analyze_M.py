@@ -1,4 +1,8 @@
 import sys, json, collections, itertools
+import os, sys
+from pathlib import Path
+_R = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_R)); os.chdir(_R)
 from statistics import mean
 sys.argv = sys.argv[:1]
 import io, contextlib

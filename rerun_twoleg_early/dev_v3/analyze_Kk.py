@@ -6,6 +6,10 @@ import glob
 import io
 import json
 import sys
+import os, sys
+from pathlib import Path
+_R = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(_R)); os.chdir(_R)
 
 sets = sys.argv[1:] or ["mk1"]
 sys.argv = sys.argv[:1]

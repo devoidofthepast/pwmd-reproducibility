@@ -1,11 +1,12 @@
 """Development step: head rule for mixed weights.
-Usage: python dev_v3/analyze_headmix.py DIR"""
+Usage: python analyze_headmix.py [DIR]"""
 import collections, glob, json, sys
-sys.path.insert(0, ".")
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import contextlib, io
 with contextlib.redirect_stdout(io.StringIO()):
     import analyze_c1 as A
-d = sys.argv[1]
+d = sys.argv[1] if len(sys.argv) > 1 else str(Path(__file__).resolve().parent / "runs_headmix_colab" / "runs_headmix")
 rows, bad_lines = [], 0
 for f in glob.glob(f"{d}/syn_*.jsonl"):
     for l in open(f):
